@@ -9,7 +9,7 @@ Everyone uses their own accounts. Nothing is shared and no keys live in this rep
 In Claude Code:
 
 ```
-/plugin marketplace add <your-github-username>/claude-council
+/plugin marketplace add Kansal06/claude-council
 /plugin install council@claude-council
 ```
 

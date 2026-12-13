@@ -3,7 +3,8 @@
   "name": "claude-council",
   "description": "Second opinions from ChatGPT and Gemini inside Claude Code.",
   "owner": {
-    "name": "Lovish Kansal"
+    "name": "Lovish Kansal",
+    "url": "https://github.com/Kansal06"
   },
   "plugins": [
     {
