@@ -1,0 +1,5 @@
+{
+  "name": "council",
+  "version": "1.0.0",
+  "description": "/council: Claude asks ChatGPT (Codex CLI) and Gemini (Gemini CLI) for second opinions, using each user's own accounts."
+}

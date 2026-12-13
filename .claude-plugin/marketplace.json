@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-council",
+  "description": "Second opinions from ChatGPT and Gemini inside Claude Code.",
+  "owner": {
+    "name": "Lovish Kansal"
+  },
+  "plugins": [
+    {
+      "name": "council",
+      "description": "/council: ask ChatGPT and Gemini the same question and compare their answers with Claude's.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
